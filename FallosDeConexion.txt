@@ -1,0 +1,2 @@
+Tarea completa
+Revisar posibles fallos de conexión con el repositorio
